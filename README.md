@@ -6,6 +6,7 @@ Ensure you have the following installed on your system:
 
 - [libvirt](https://libvirt.org/) (latest version recommended)
 - [Terraform](https://developer.hashicorp.com/terraform) (latest version recommended)
+- [Docker](https://www.docker.com/) (latest version recommended)
 
 ## Deploying environment
 
