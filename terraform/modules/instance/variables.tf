@@ -1,0 +1,9 @@
+variable "name" {}
+variable "network_id" {}
+variable "ipv4" {}
+variable "ipv6" {}
+variable "volume_base_id" {}
+variable "user_data" {}
+variable "network_config" {}
+variable "vcpu" {}
+variable "memory" {}
