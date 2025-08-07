@@ -22,12 +22,14 @@ resource "libvirt_volume" "base" {
 resource "libvirt_volume" "control_plane_image" {
   name           = "${var.naming_prefix}control_plane_image"
   base_volume_id = libvirt_volume.base.id
+  size           = 10737418240
 }
 
 resource "libvirt_volume" "worker_images" {
   for_each       = { for ip in var.worker_ipv4s : "worker_${replace(ip, "\\.", "-")}" => ip }
   name           = "${var.naming_prefix}${each.key}_image"
   base_volume_id = libvirt_volume.base.id
+  size           = 10737418240
 }
 
 data "template_file" "user_data" {
