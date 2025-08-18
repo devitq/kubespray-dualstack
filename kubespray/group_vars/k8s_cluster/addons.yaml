@@ -1,0 +1,6 @@
+---
+
+enable_dns_autoscaler: false
+enable_nodelocaldns: false
+helm_enabled: true
+local_path_provisioner_enabled: true
