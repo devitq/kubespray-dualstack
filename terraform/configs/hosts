@@ -1,7 +1,0 @@
-10.6.6.1  _gateway
-
-10.6.6.10 control-plane
-2001:db8:ca2:2::10 control-plane
-
-10.6.6.20 worker-1
-2001:db8:ca2:2::20 worker-1

@@ -1,30 +1,7 @@
 ---
 
-# Old settings
-# ipv4_stack: false
-# ipv6_stack: true
-
-# kube_network_plugin: calico
-
-# kube_pods_subnet_ipv6: fd85:ee78:d8a6:8607::1:0000/112
-# kube_service_addresses_ipv6: fd85:ee78:d8a6:8607::1000/116
-# kube_network_node_prefix_ipv6: 119
-# calico_ipv6pool_cidr: "{{ kube_pods_subnet_ipv6 }}"
-# calico_pool_blocksize_ipv6: 116
-# nat_outgoing_ipv6: true
-
-
-# Settings for ipv6 only from Kubespray github tests
-
 ipv4_stack: true
 ipv6_stack: true
 kube_network_plugin: calico
 etcd_deployment_type: kubeadm
 kube_proxy_mode: iptables
-enable_nodelocaldns: false
-
-
-# Settings for dualstack from Kubespray github tests
-
-# ipv4_stack: true
-# ipv6_stack: true

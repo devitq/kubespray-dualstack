@@ -30,3 +30,8 @@ write_files:
     append: true
     encoding: b64
     content: ${hosts_file}
+  - path: /home/ubuntu/manifest.yaml
+    owner: ubuntu:ubuntu
+    encoding: b64
+    defer: true
+    content: ${manifest_file}
