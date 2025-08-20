@@ -3,6 +3,7 @@ network:
   version: 2
   ethernets:
     enp1s0:
+      accept-ra: false
       dhcp4: false
       dhcp6: false
       addresses:
